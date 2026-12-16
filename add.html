@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Добавить устройство — TechTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <span class="brand-logo mr-2">TT</span>
+        <span>TechTrack</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Главная</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="registry.html">Реестр техники</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="add.html">Добавить устройство</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Основной контент -->
+  <main class="container my-5">
+    <h2 class="h3 text-center mb-4">Добавление нового оборудования</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="form-card">
+          <form name="deviceForm" id="deviceForm" novalidate>
+            <div class="form-group">
+              <label for="invNumber">Инвентарный номер</label>
+              <input type="text" class="form-control custom-input" id="invNumber" name="invNumber" placeholder="Например: INV-1006" required>
+            </div>
+
+            <div class="form-group">
+              <label for="deviceName">Наименование и модель</label>
+              <input type="text" class="form-control custom-input" id="deviceName" name="deviceName" placeholder="Например: Монитор Samsung 27&quot;" required>
+            </div>
+
+            <div class="form-group">
+              <label for="category">Категория устройства</label>
+              <select class="form-control custom-input" id="category" name="category" required>
+                <option value="">Выберите категорию...</option>
+                <option value="Компьютеры">Компьютеры</option>
+                <option value="Ноутбуки">Ноутбуки</option>
+                <option value="Мониторы">Мониторы</option>
+                <option value="Оргтехника">Оргтехника</option>
+                <option value="Периферия">Периферия</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="responsible">Кабинет и ответственный</label>
+              <input type="text" class="form-control custom-input" id="responsible" name="responsible" placeholder="Например: Каб. 205 (Козлов А.В.)" required>
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="price">Стоимость (руб.)</label>
+              <input type="number" class="form-control custom-input" id="price" name="price" placeholder="Например: 45000" required>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn custom-btn-cyan px-5 py-2">Добавить в базу</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="custom-footer text-center py-3">
+    <div class="container">
+      <small>© 2026 TechTrack — Система учёта вычислительной техники</small>
+    </div>
+  </footer>
+
+</body>
+</html>
